@@ -1,0 +1,154 @@
+**************** skM0_enderman.d3dtx FAILURE REPORT ****************
+
+
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set JesseMale at priority 200 
+ Enabling Resource Set JesseMale101 at priority -1 
+ Enabling Resource Set JesseMale102 at priority -2 
+ Enabling Resource Set JesseMale103 at priority -3 
+ Enabling Resource Set JesseMale104 at priority -4 
+ Enabling Resource Set JesseMale105 at priority -5 
+ Enabling Resource Set JesseMale106 at priority -6 
+ Enabling Resource Set JesseMale107 at priority -7 
+ Enabling Resource Set JesseMale108 at priority 210 
+ Enabling Resource Set JesseMaleChores101 at priority -1 
+ Enabling Resource Set JesseMaleChores102 at priority -2 
+ Enabling Resource Set JesseMaleChores103 at priority -3 
+ Enabling Resource Set JesseMaleChores104 at priority -4 
+ Enabling Resource Set JesseMaleChores105 at priority -5 
+ Enabling Resource Set JesseMaleChores106 at priority -6 
+ Enabling Resource Set JesseMaleChores107 at priority -7 
+ Enabling Resource Set JesseMaleChores108 at priority 200 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Enabling Resource Set Minecraft107 at priority -7 
+ Enabling Resource Set Minecraft108 at priority 100 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM0/ENDERMAN/TEXTURES/SKM0_ENDERMAN.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Builds/Patches/Minecraft_108/AllPlatforms/JesseMale/Shared/Textures/skM0_enderman.d3dtx 
+ Loaded: skM0_enderman.d3dtx 
+ Loaded: tmp8avign.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: skM0_enderman.d3dtx failed to load 
+ ERROR! 'skM0_enderman.d3dtx' has failed to load from any source 
+
+Build process reported failure for skM0_enderman.d3dtx 
+
+
+
+**************** skM1_jesseArmoredIvor.d3dtx FAILURE REPORT ****************
+
+
+ Core Error: The audio message queue is full, and the Audio engine will behave erratically.  This is a serious error 
+  
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set JesseMale at priority 200 
+ Enabling Resource Set JesseMale101 at priority -1 
+ Enabling Resource Set JesseMale102 at priority -2 
+ Enabling Resource Set JesseMale103 at priority -3 
+ Enabling Resource Set JesseMale104 at priority -4 
+ Enabling Resource Set JesseMale105 at priority -5 
+ Enabling Resource Set JesseMale106 at priority -6 
+ Enabling Resource Set JesseMale107 at priority -7 
+ Enabling Resource Set JesseMale108 at priority 210 
+ Enabling Resource Set JesseMaleChores101 at priority -1 
+ Enabling Resource Set JesseMaleChores102 at priority -2 
+ Enabling Resource Set JesseMaleChores103 at priority -3 
+ Enabling Resource Set JesseMaleChores104 at priority -4 
+ Enabling Resource Set JesseMaleChores105 at priority -5 
+ Enabling Resource Set JesseMaleChores106 at priority -6 
+ Enabling Resource Set JesseMaleChores107 at priority -7 
+ Enabling Resource Set JesseMaleChores108 at priority 200 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Enabling Resource Set Minecraft107 at priority -7 
+ Enabling Resource Set Minecraft108 at priority 100 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDIVOR.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDIVOR.TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDIVOR.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Builds/Patches/Minecraft_108/AllPlatforms/JesseMale/Shared/Textures/skM1_jesseArmoredIvor.d3dtx 
+ Loaded: skM1_jesseArmoredIvor.d3dtx 
+ Loaded: tmpxxxcty.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: skM1_jesseArmoredIvor.d3dtx failed to load 
+ ERROR! 'skM1_jesseArmoredIvor.d3dtx' has failed to load from any source 
+
+Build process reported failure for skM0_enderman.d3dtx 
+Build process reported failure for skM1_jesseArmoredIvor.d3dtx 
+
+
+
+**************** skM1_jesseArmoredSoren.d3dtx FAILURE REPORT ****************
+
+
+ Core Error: The audio message queue is full, and the Audio engine will behave erratically.  This is a serious error 
+  
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set JesseMale at priority 200 
+ Enabling Resource Set JesseMale101 at priority -1 
+ Enabling Resource Set JesseMale102 at priority -2 
+ Enabling Resource Set JesseMale103 at priority -3 
+ Enabling Resource Set JesseMale104 at priority -4 
+ Enabling Resource Set JesseMale105 at priority -5 
+ Enabling Resource Set JesseMale106 at priority -6 
+ Enabling Resource Set JesseMale107 at priority -7 
+ Enabling Resource Set JesseMale108 at priority 210 
+ Enabling Resource Set JesseMaleChores101 at priority -1 
+ Enabling Resource Set JesseMaleChores102 at priority -2 
+ Enabling Resource Set JesseMaleChores103 at priority -3 
+ Enabling Resource Set JesseMaleChores104 at priority -4 
+ Enabling Resource Set JesseMaleChores105 at priority -5 
+ Enabling Resource Set JesseMaleChores106 at priority -6 
+ Enabling Resource Set JesseMaleChores107 at priority -7 
+ Enabling Resource Set JesseMaleChores108 at priority 200 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Enabling Resource Set Minecraft107 at priority -7 
+ Enabling Resource Set Minecraft108 at priority 100 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDSOREN.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDSOREN.TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDSOREN.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Builds/Patches/Minecraft_108/AllPlatforms/JesseMale/Shared/Textures/skM1_jesseArmoredSoren.d3dtx 
+ Loaded: skM1_jesseArmoredSoren.d3dtx 
+ Loaded: tmpxwtrbo.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: skM1_jesseArmoredSoren.d3dtx failed to load 
+ ERROR! 'skM1_jesseArmoredSoren.d3dtx' has failed to load from any source 
+
+Build process reported failure for skM1_jesseArmoredIvor.d3dtx 
+Build process reported failure for skM1_jesseArmoredSoren.d3dtx 
+
+
+

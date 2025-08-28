@@ -1,0 +1,136 @@
+**************** obj_bookAtlasBase_glow.d3dtx FAILURE REPORT ****************
+
+
+ Core Error: The audio message queue is full, and the Audio engine will behave erratically.  This is a serious error 
+  
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Enabling Resource Set Minecraft107 at priority -7 
+ Enabling Resource Set Minecraft108 at priority 200 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//TEXTURES/MINECRAFT/OBJ_BOOKATLASBASE_GLOW.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Minecraft108/Textures/obj_bookAtlasBase_glow.d3dtx 
+ Loaded: obj_bookAtlasBase_glow.d3dtx 
+ Loaded: tmpjnctwc.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: obj_bookAtlasBase_glow.d3dtx failed to load 
+ ERROR! 'obj_bookAtlasBase_glow.d3dtx' has failed to load from any source 
+
+Build process reported failure for obj_bookAtlasBase_glow.d3dtx 
+
+
+
+**************** obj_bookAtlasPage_detail.d3dtx FAILURE REPORT ****************
+
+
+ Core Error: The audio message queue is full, and the Audio engine will behave erratically.  This is a serious error 
+  
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Enabling Resource Set Minecraft107 at priority -7 
+ Enabling Resource Set Minecraft108 at priority 200 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//TEXTURES/MINECRAFT/OBJ_BOOKATLASPAGE_DETAIL.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Minecraft108/Textures/obj_bookAtlasPage_detail.d3dtx 
+ Loaded: obj_bookAtlasPage_detail.d3dtx 
+ Loaded: tmpe6xysi.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: obj_bookAtlasPage_detail.d3dtx failed to load 
+ ERROR! 'obj_bookAtlasPage_detail.d3dtx' has failed to load from any source 
+
+Build process reported failure for obj_bookAtlasBase_glow.d3dtx 
+Build process reported failure for obj_bookAtlasPage_detail.d3dtx 
+
+
+
+**************** obj_bookAtlasPage_glow.d3dtx FAILURE REPORT ****************
+
+
+ Core Error: The audio message queue is full, and the Audio engine will behave erratically.  This is a serious error 
+  
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Enabling Resource Set Minecraft107 at priority -7 
+ Enabling Resource Set Minecraft108 at priority 200 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//TEXTURES/MINECRAFT/OBJ_BOOKATLASPAGE_GLOW.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Minecraft108/Textures/obj_bookAtlasPage_glow.d3dtx 
+ Loaded: obj_bookAtlasPage_glow.d3dtx 
+ Loaded: tmp5tuc63.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: obj_bookAtlasPage_glow.d3dtx failed to load 
+ ERROR! 'obj_bookAtlasPage_glow.d3dtx' has failed to load from any source 
+
+Build process reported failure for obj_bookAtlasBase_glow.d3dtx 
+Build process reported failure for obj_bookAtlasPage_detail.d3dtx 
+Build process reported failure for obj_bookAtlasPage_glow.d3dtx 
+
+
+
+**************** obj_gunGatlingRedstone_glow.d3dtx FAILURE REPORT ****************
+
+
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Enabling Resource Set Minecraft107 at priority -7 
+ Enabling Resource Set Minecraft108 at priority 200 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//TEXTURES/MINECRAFT/OBJ_GUNGATLINGREDSTONE_GLOW.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Minecraft108/Textures/obj_gunGatlingRedstone_glow.d3dtx 
+ Loaded: obj_gunGatlingRedstone_glow.d3dtx 
+ Loaded: tmpyo6p27.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: obj_gunGatlingRedstone_glow.d3dtx failed to load 
+ ERROR! 'obj_gunGatlingRedstone_glow.d3dtx' has failed to load from any source 
+
+Build process reported failure for obj_bookAtlasBase_glow.d3dtx 
+Build process reported failure for obj_bookAtlasPage_detail.d3dtx 
+Build process reported failure for obj_bookAtlasPage_glow.d3dtx 
+Build process reported failure for obj_gunGatlingRedstone_glow.d3dtx 
+
+
+

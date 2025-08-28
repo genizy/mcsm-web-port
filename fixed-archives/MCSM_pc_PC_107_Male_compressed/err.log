@@ -1,0 +1,736 @@
+**************** skM1_jesseArmoredIvor.d3dtx FAILURE REPORT ****************
+
+
+ Loaded: _Project.soundeventbankmap 
+ Disabling Resource Set Dev 
+ Attempting to unload resource set "Dev" failed to unload "project_dev.prop" 
+ Failed to unload resource set "Dev" 
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set JesseMale at priority 200 
+ Enabling Resource Set JesseMale101 at priority -1 
+ Loaded: Menu.soundeventbankmap 
+ Loaded: Minecraft101.soundeventbankmap 
+ Loaded: Minecraft102.soundeventbankmap 
+ Loaded: Minecraft103.soundeventbankmap 
+ Loaded: Minecraft104.soundeventbankmap 
+ Loaded: Minecraft105.soundeventbankmap 
+ Loaded: Minecraft106.soundeventbankmap 
+ Loaded: Minecraft107.soundeventbankmap 
+ Loaded: Minecraft108.soundeventbankmap 
+ Enabling Resource Set JesseMale102 at priority -2 
+ Enabling Resource Set JesseMale103 at priority -3 
+ Enabling Resource Set JesseMale104 at priority -4 
+ Enabling Resource Set JesseMale105 at priority -5 
+ Enabling Resource Set JesseMale106 at priority -6 
+ Enabling Resource Set JesseMale107 at priority 210 
+ Enabling Resource Set JesseMaleChores101 at priority -1 
+ Enabling Resource Set JesseMaleChores102 at priority -2 
+ Enabling Resource Set JesseMaleChores103 at priority -3 
+ Enabling Resource Set JesseMaleChores104 at priority -4 
+ Enabling Resource Set JesseMaleChores105 at priority -5 
+ Enabling Resource Set JesseMaleChores106 at priority -6 
+ Enabling Resource Set JesseMaleChores107 at priority 200 
+ Enabling Resource Set Menu at priority 150 
+ Growing pool "Block128" to 23040 
+ Growing pool "Block128" to 23552 
+ Growing pool "Block128" to 24064 
+ Growing pool "Block128" to 24576 
+ Growing pool "Block128" to 25088 
+ Growing pool "Block128" to 25600 
+ Growing pool "Block128" to 26112 
+ Loaded: Menu.soundeventbankmap 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Growing pool "Block128" to 26624 
+ Growing pool "Block128" to 27136 
+ Growing pool "Block128" to 27648 
+ Growing pool "Block128" to 28160 
+ Growing pool "Block128" to 28672 
+ Growing pool "Block128" to 29184 
+ Growing pool "Block128" to 29696 
+ Growing pool "Block128" to 30208 
+ Growing pool "Block128" to 30720 
+ Growing pool "Block128" to 31232 
+ Growing pool "Block128" to 31744 
+ Growing pool "Block128" to 32256 
+ Growing pool "Block128" to 32768 
+ Growing pool "Block128" to 33280 
+ Growing pool "Block128" to 33792 
+ Growing pool "Block128" to 34304 
+ Growing pool "Block128" to 34816 
+ Growing pool "Block128" to 35328 
+ Growing pool "Block128" to 35840 
+ Growing pool "Block128" to 36352 
+ Growing pool "Block128" to 36864 
+ Growing pool "Block128" to 37376 
+ Growing pool "Block128" to 37888 
+ Growing pool "Block128" to 38400 
+ Growing pool "Block128" to 38912 
+ Growing pool "Block128" to 39424 
+ Growing pool "Block128" to 39936 
+ Loaded: Minecraft101.soundeventbankmap 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Growing pool "Block128" to 40448 
+ Loaded: Minecraft102.soundeventbankmap 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Loaded: Minecraft103.soundeventbankmap 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Growing pool "Block128" to 40960 
+ Growing pool "Block128" to 41472 
+ Growing pool "Block128" to 41984 
+ Growing pool "Block128" to 42496 
+ Growing pool "Block128" to 43008 
+ Growing pool "Block128" to 43520 
+ Loaded: Minecraft104.soundeventbankmap 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Growing pool "Block48" to 20480 
+ Loaded: Minecraft105.soundeventbankmap 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Loaded: Minecraft106.soundeventbankmap 
+ Enabling Resource Set Minecraft107 at priority 100 
+ Loaded: Minecraft107.soundeventbankmap 
+ Enabling Resource Set Project at priority 50 
+ HandleObjectInfo::Unload : Unloading: _Project.soundeventbankmap (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: anim_group_properties.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: animmood.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: animpalette.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: chorecorder_agent_session.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: chorecorder_session.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: common_sound_event_preload.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: connectedcontent.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: depthOfFieldSample_allBlurry.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: depthOfFieldSample_infinity.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactiongetminlength.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionlogicembedded.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionrandomrange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionremapvaluetorange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbankcondition.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionfitsinblock.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogicembedded.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogicrange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actcursor.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actevent.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acteventplaypaletteanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actmodulenode.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningmood.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningpalette.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_after_effect.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_animation.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_context_menu.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_cursor.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dialog.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dialog_choice.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlg_choice_presentation.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlg_ProductionReport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_OutdatedChore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_OutputIndex.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_production_allNodes.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_ProductionReport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_ScriptOutput.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_footsteps2.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_inversekinematics.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_inversekinematicsattach.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_light.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_lightprobe.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_lipsync.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_movieplayer.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_nav_cam.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_null.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_particleaffector.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_particleemitter.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_path_to.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_procedual_look_at.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_renderable.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_rollover.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_brush.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_brushoutline.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_dof.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_lightenv.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_tonemap.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_tonemap_rgb.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_vignette.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_skeleton.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_3d.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_3d_params.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_ambience_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_data.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_event_preload_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_listener_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_music_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_reverb_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_sfx_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_soundevent_emitter.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_soundsnapshot.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_style.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_text.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_text2.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_transition_map.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_trigger.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_vfx_group.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_viewport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_voicespeaker.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: platform.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playanimorchore.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playmoodtransitionanim.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playpaletteanimorchore.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: ratings.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: silo.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionlogic.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbank.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogic.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acteventplayanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actnode.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningplaypaletteanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningplaytransitionanim.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_chorecorder.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_selectable.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actaction.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actcondition.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbanknode.prop (0 frames old.) 
+ Attempting to unload resource set "Project" failed to unload "cam_lensKit.prop" 
+ Attempting to unload resource set "Project" failed to unload "default.font" 
+ Attempting to unload resource set "Project" failed to unload "module_camera.prop" 
+ Attempting to unload resource set "Project" failed to unload "module_footsteps.prop" 
+ Attempting to unload resource set "Project" failed to unload "module_walk_animator.prop" 
+ Attempting to unload resource set "Project" failed to unload "project.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_audio.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_auto_acting.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_chorecorder.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_connectedcontent.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_crowdPlay.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_debug.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_dlg.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_export.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_gamewindow.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_general.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_http.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_idle.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lang.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_language.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lipsync2.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lua.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_menu.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_overlay.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_production.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_qte.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_render_system.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_resources.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_revisioncontrol.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_settings.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_usage.prop" 
+ Attempting to unload resource set "Project" failed to unload "propertyPreset.prop" 
+ Attempting to unload resource set "Project" failed to unload "propertyPresets_depthOfFieldSAMPLE.prop" 
+ Attempting to unload resource set "Project" failed to unload "resourceSets.prop" 
+ Attempting to unload resource set "Project" failed to unload "user.prop" 
+ Failed to unload resource set "Project" 
+ Loaded: _Project.soundeventbankmap 
+ Enabling Resource Set UI at priority 125 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDIVOR.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDIVOR.TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDIVOR.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Builds/Patches/Minecraft_107/AllPlatforms/JesseMale/Shared/Textures/skM1_jesseArmoredIvor.d3dtx 
+ Loaded: skM1_jesseArmoredIvor.d3dtx 
+ Loaded: tmpheaano.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: skM1_jesseArmoredIvor.d3dtx failed to load 
+ ERROR! 'skM1_jesseArmoredIvor.d3dtx' has failed to load from any source 
+
+Build process reported failure for skM1_jesseArmoredIvor.d3dtx 
+
+
+
+**************** skM1_jesseArmoredSoren.d3dtx FAILURE REPORT ****************
+
+
+ Loaded: _Project.soundeventbankmap 
+ Disabling Resource Set Dev 
+ Attempting to unload resource set "Dev" failed to unload "project_dev.prop" 
+ Failed to unload resource set "Dev" 
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set JesseMale at priority 200 
+ Enabling Resource Set JesseMale101 at priority -1 
+ Loaded: Menu.soundeventbankmap 
+ Loaded: Minecraft101.soundeventbankmap 
+ Loaded: Minecraft102.soundeventbankmap 
+ Loaded: Minecraft103.soundeventbankmap 
+ Loaded: Minecraft104.soundeventbankmap 
+ Loaded: Minecraft105.soundeventbankmap 
+ Loaded: Minecraft106.soundeventbankmap 
+ Loaded: Minecraft107.soundeventbankmap 
+ Loaded: Minecraft108.soundeventbankmap 
+ Enabling Resource Set JesseMale102 at priority -2 
+ Enabling Resource Set JesseMale103 at priority -3 
+ Enabling Resource Set JesseMale104 at priority -4 
+ Enabling Resource Set JesseMale105 at priority -5 
+ Enabling Resource Set JesseMale106 at priority -6 
+ Enabling Resource Set JesseMale107 at priority 210 
+ Enabling Resource Set JesseMaleChores101 at priority -1 
+ Enabling Resource Set JesseMaleChores102 at priority -2 
+ Enabling Resource Set JesseMaleChores103 at priority -3 
+ Enabling Resource Set JesseMaleChores104 at priority -4 
+ Enabling Resource Set JesseMaleChores105 at priority -5 
+ Enabling Resource Set JesseMaleChores106 at priority -6 
+ Enabling Resource Set JesseMaleChores107 at priority 200 
+ Enabling Resource Set Menu at priority 150 
+ Growing pool "Block128" to 23040 
+ Growing pool "Block128" to 23552 
+ Growing pool "Block128" to 24064 
+ Growing pool "Block128" to 24576 
+ Growing pool "Block128" to 25088 
+ Growing pool "Block128" to 25600 
+ Growing pool "Block128" to 26112 
+ Loaded: Menu.soundeventbankmap 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Growing pool "Block128" to 26624 
+ Growing pool "Block128" to 27136 
+ Growing pool "Block128" to 27648 
+ Growing pool "Block128" to 28160 
+ Growing pool "Block128" to 28672 
+ Growing pool "Block128" to 29184 
+ Growing pool "Block128" to 29696 
+ Growing pool "Block128" to 30208 
+ Growing pool "Block128" to 30720 
+ Growing pool "Block128" to 31232 
+ Growing pool "Block128" to 31744 
+ Growing pool "Block128" to 32256 
+ Growing pool "Block128" to 32768 
+ Growing pool "Block128" to 33280 
+ Growing pool "Block128" to 33792 
+ Growing pool "Block128" to 34304 
+ Growing pool "Block128" to 34816 
+ Growing pool "Block128" to 35328 
+ Growing pool "Block128" to 35840 
+ Growing pool "Block128" to 36352 
+ Growing pool "Block128" to 36864 
+ Growing pool "Block128" to 37376 
+ Growing pool "Block128" to 37888 
+ Growing pool "Block128" to 38400 
+ Growing pool "Block128" to 38912 
+ Growing pool "Block128" to 39424 
+ Growing pool "Block128" to 39936 
+ Loaded: Minecraft101.soundeventbankmap 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Growing pool "Block128" to 40448 
+ Loaded: Minecraft102.soundeventbankmap 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Loaded: Minecraft103.soundeventbankmap 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Growing pool "Block128" to 40960 
+ Growing pool "Block128" to 41472 
+ Growing pool "Block128" to 41984 
+ Growing pool "Block128" to 42496 
+ Growing pool "Block128" to 43008 
+ Growing pool "Block128" to 43520 
+ Loaded: Minecraft104.soundeventbankmap 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Growing pool "Block48" to 20480 
+ Loaded: Minecraft105.soundeventbankmap 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Loaded: Minecraft106.soundeventbankmap 
+ Enabling Resource Set Minecraft107 at priority 100 
+ Loaded: Minecraft107.soundeventbankmap 
+ Enabling Resource Set Project at priority 50 
+ HandleObjectInfo::Unload : Unloading: _Project.soundeventbankmap (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: anim_group_properties.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: animmood.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: animpalette.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: chorecorder_agent_session.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: chorecorder_session.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: common_sound_event_preload.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: connectedcontent.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: depthOfFieldSample_allBlurry.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: depthOfFieldSample_infinity.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactiongetminlength.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionlogicembedded.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionrandomrange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionremapvaluetorange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbankcondition.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionfitsinblock.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogicembedded.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogicrange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actcursor.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actevent.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acteventplaypaletteanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actmodulenode.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningmood.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningpalette.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_after_effect.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_animation.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_context_menu.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_cursor.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dialog.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dialog_choice.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlg_choice_presentation.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlg_ProductionReport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_OutdatedChore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_OutputIndex.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_production_allNodes.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_ProductionReport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_ScriptOutput.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_footsteps2.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_inversekinematics.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_inversekinematicsattach.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_light.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_lightprobe.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_lipsync.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_movieplayer.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_nav_cam.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_null.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_particleaffector.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_particleemitter.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_path_to.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_procedual_look_at.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_renderable.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_rollover.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_brush.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_brushoutline.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_dof.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_lightenv.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_tonemap.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_tonemap_rgb.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_vignette.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_skeleton.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_3d.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_3d_params.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_ambience_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_data.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_event_preload_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_listener_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_music_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_reverb_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_sfx_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_soundevent_emitter.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_soundsnapshot.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_style.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_text.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_text2.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_transition_map.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_trigger.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_vfx_group.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_viewport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_voicespeaker.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: platform.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playanimorchore.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playmoodtransitionanim.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playpaletteanimorchore.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: ratings.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: silo.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionlogic.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbank.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogic.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acteventplayanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actnode.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningplaypaletteanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningplaytransitionanim.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_chorecorder.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_selectable.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actaction.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actcondition.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbanknode.prop (0 frames old.) 
+ Attempting to unload resource set "Project" failed to unload "cam_lensKit.prop" 
+ Attempting to unload resource set "Project" failed to unload "default.font" 
+ Attempting to unload resource set "Project" failed to unload "module_camera.prop" 
+ Attempting to unload resource set "Project" failed to unload "module_footsteps.prop" 
+ Attempting to unload resource set "Project" failed to unload "module_walk_animator.prop" 
+ Attempting to unload resource set "Project" failed to unload "project.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_audio.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_auto_acting.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_chorecorder.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_connectedcontent.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_crowdPlay.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_debug.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_dlg.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_export.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_gamewindow.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_general.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_http.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_idle.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lang.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_language.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lipsync2.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lua.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_menu.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_overlay.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_production.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_qte.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_render_system.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_resources.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_revisioncontrol.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_settings.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_usage.prop" 
+ Attempting to unload resource set "Project" failed to unload "propertyPreset.prop" 
+ Attempting to unload resource set "Project" failed to unload "propertyPresets_depthOfFieldSAMPLE.prop" 
+ Attempting to unload resource set "Project" failed to unload "resourceSets.prop" 
+ Attempting to unload resource set "Project" failed to unload "user.prop" 
+ Failed to unload resource set "Project" 
+ Loaded: _Project.soundeventbankmap 
+ Enabling Resource Set UI at priority 125 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDSOREN.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDSOREN.TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM1/JESSE/TEXTURES/SKM1_JESSEARMOREDSOREN.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Builds/Patches/Minecraft_107/AllPlatforms/JesseMale/Shared/Textures/skM1_jesseArmoredSoren.d3dtx 
+ Loaded: skM1_jesseArmoredSoren.d3dtx 
+ Loaded: tmp9qsgjh.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: skM1_jesseArmoredSoren.d3dtx failed to load 
+ ERROR! 'skM1_jesseArmoredSoren.d3dtx' has failed to load from any source 
+
+Build process reported failure for skM1_jesseArmoredIvor.d3dtx 
+Build process reported failure for skM1_jesseArmoredSoren.d3dtx 
+
+
+
+**************** skM0_enderman.d3dtx FAILURE REPORT ****************
+
+
+ Loaded: _Project.soundeventbankmap 
+ Disabling Resource Set Dev 
+ Attempting to unload resource set "Dev" failed to unload "project_dev.prop" 
+ Failed to unload resource set "Dev" 
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set JesseMale at priority 200 
+ Enabling Resource Set JesseMale101 at priority -1 
+ Loaded: Menu.soundeventbankmap 
+ Loaded: Minecraft101.soundeventbankmap 
+ Loaded: Minecraft102.soundeventbankmap 
+ Loaded: Minecraft103.soundeventbankmap 
+ Loaded: Minecraft104.soundeventbankmap 
+ Loaded: Minecraft105.soundeventbankmap 
+ Loaded: Minecraft106.soundeventbankmap 
+ Loaded: Minecraft107.soundeventbankmap 
+ Loaded: Minecraft108.soundeventbankmap 
+ Enabling Resource Set JesseMale102 at priority -2 
+ Enabling Resource Set JesseMale103 at priority -3 
+ Enabling Resource Set JesseMale104 at priority -4 
+ Enabling Resource Set JesseMale105 at priority -5 
+ Enabling Resource Set JesseMale106 at priority -6 
+ Enabling Resource Set JesseMale107 at priority 210 
+ Enabling Resource Set JesseMaleChores101 at priority -1 
+ Enabling Resource Set JesseMaleChores102 at priority -2 
+ Enabling Resource Set JesseMaleChores103 at priority -3 
+ Enabling Resource Set JesseMaleChores104 at priority -4 
+ Enabling Resource Set JesseMaleChores105 at priority -5 
+ Enabling Resource Set JesseMaleChores106 at priority -6 
+ Enabling Resource Set JesseMaleChores107 at priority 200 
+ Enabling Resource Set Menu at priority 150 
+ Growing pool "Block128" to 23040 
+ Growing pool "Block128" to 23552 
+ Growing pool "Block128" to 24064 
+ Growing pool "Block128" to 24576 
+ Growing pool "Block128" to 25088 
+ Growing pool "Block128" to 25600 
+ Growing pool "Block128" to 26112 
+ Loaded: Menu.soundeventbankmap 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Growing pool "Block128" to 26624 
+ Growing pool "Block128" to 27136 
+ Growing pool "Block128" to 27648 
+ Growing pool "Block128" to 28160 
+ Growing pool "Block128" to 28672 
+ Growing pool "Block128" to 29184 
+ Growing pool "Block128" to 29696 
+ Growing pool "Block128" to 30208 
+ Growing pool "Block128" to 30720 
+ Growing pool "Block128" to 31232 
+ Growing pool "Block128" to 31744 
+ Growing pool "Block128" to 32256 
+ Growing pool "Block128" to 32768 
+ Growing pool "Block128" to 33280 
+ Growing pool "Block128" to 33792 
+ Growing pool "Block128" to 34304 
+ Growing pool "Block128" to 34816 
+ Growing pool "Block128" to 35328 
+ Growing pool "Block128" to 35840 
+ Growing pool "Block128" to 36352 
+ Growing pool "Block128" to 36864 
+ Growing pool "Block128" to 37376 
+ Growing pool "Block128" to 37888 
+ Growing pool "Block128" to 38400 
+ Growing pool "Block128" to 38912 
+ Growing pool "Block128" to 39424 
+ Growing pool "Block128" to 39936 
+ Loaded: Minecraft101.soundeventbankmap 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Growing pool "Block128" to 40448 
+ Loaded: Minecraft102.soundeventbankmap 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Loaded: Minecraft103.soundeventbankmap 
+ Enabling Resource Set Minecraft104 at priority -4 
+ Growing pool "Block128" to 40960 
+ Growing pool "Block128" to 41472 
+ Growing pool "Block128" to 41984 
+ Growing pool "Block128" to 42496 
+ Growing pool "Block128" to 43008 
+ Growing pool "Block128" to 43520 
+ Loaded: Minecraft104.soundeventbankmap 
+ Enabling Resource Set Minecraft105 at priority -5 
+ Growing pool "Block48" to 20480 
+ Loaded: Minecraft105.soundeventbankmap 
+ Enabling Resource Set Minecraft106 at priority -6 
+ Loaded: Minecraft106.soundeventbankmap 
+ Enabling Resource Set Minecraft107 at priority 100 
+ Loaded: Minecraft107.soundeventbankmap 
+ Enabling Resource Set Project at priority 50 
+ HandleObjectInfo::Unload : Unloading: _Project.soundeventbankmap (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: anim_group_properties.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: animmood.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: animpalette.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: chorecorder_agent_session.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: chorecorder_session.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: common_sound_event_preload.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: connectedcontent.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: depthOfFieldSample_allBlurry.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: depthOfFieldSample_infinity.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactiongetminlength.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionlogicembedded.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionrandomrange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionremapvaluetorange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbankcondition.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionfitsinblock.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogicembedded.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogicrange.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actcursor.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actevent.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acteventplaypaletteanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actmodulenode.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningmood.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningpalette.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_after_effect.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_animation.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_context_menu.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_cursor.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dialog.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dialog_choice.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlg_choice_presentation.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlg_ProductionReport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_OutdatedChore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_OutputIndex.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_production_allNodes.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_ProductionReport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_dlgProps_ScriptOutput.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_footsteps2.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_inversekinematics.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_inversekinematicsattach.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_light.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_lightprobe.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_lipsync.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_movieplayer.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_nav_cam.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_null.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_particleaffector.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_particleemitter.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_path_to.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_procedual_look_at.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_renderable.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_rollover.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_brush.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_brushoutline.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_dof.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_lightenv.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_tonemap.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_tonemap_rgb.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_scene_vignette.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_skeleton.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_3d.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_3d_params.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_ambience_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_data.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_event_preload_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_listener_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_music_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_reverb_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_sound_sfx_interface.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_soundevent_emitter.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_soundsnapshot.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_style.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_text.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_text2.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_transition_map.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_trigger.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_vfx_group.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_viewport.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_voicespeaker.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: platform.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playanimorchore.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playmoodtransitionanim.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: playpaletteanimorchore.actm (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: ratings.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: silo.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actactionlogic.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbank.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actconditionlogic.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acteventplayanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actnode.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningplaypaletteanimorchore.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_acttuningplaytransitionanim.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_chorecorder.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_selectable.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actaction.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actcondition.prop (0 frames old.) 
+ HandleObjectInfo::Unload : Unloading: module_act_actbanknode.prop (0 frames old.) 
+ Attempting to unload resource set "Project" failed to unload "cam_lensKit.prop" 
+ Attempting to unload resource set "Project" failed to unload "default.font" 
+ Attempting to unload resource set "Project" failed to unload "module_camera.prop" 
+ Attempting to unload resource set "Project" failed to unload "module_footsteps.prop" 
+ Attempting to unload resource set "Project" failed to unload "module_walk_animator.prop" 
+ Attempting to unload resource set "Project" failed to unload "project.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_audio.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_auto_acting.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_chorecorder.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_connectedcontent.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_crowdPlay.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_debug.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_dlg.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_export.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_gamewindow.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_general.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_http.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_idle.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lang.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_language.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lipsync2.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_lua.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_menu.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_overlay.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_production.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_qte.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_render_system.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_resources.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_revisioncontrol.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_settings.prop" 
+ Attempting to unload resource set "Project" failed to unload "project_usage.prop" 
+ Attempting to unload resource set "Project" failed to unload "propertyPreset.prop" 
+ Attempting to unload resource set "Project" failed to unload "propertyPresets_depthOfFieldSAMPLE.prop" 
+ Attempting to unload resource set "Project" failed to unload "resourceSets.prop" 
+ Attempting to unload resource set "Project" failed to unload "user.prop" 
+ Failed to unload resource set "Project" 
+ Loaded: _Project.soundeventbankmap 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//CHARACTERS/SKM0/ENDERMAN/TEXTURES/SKM0_ENDERMAN.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Builds/Patches/Minecraft_107/AllPlatforms/JesseMale/Shared/Textures/skM0_enderman.d3dtx 
+ Loaded: skM0_enderman.d3dtx 
+ Loaded: tmpw3_rej.prop 
+ Core Error: Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ Core Error: skM0_enderman.d3dtx failed to load 
+ ERROR! 'skM0_enderman.d3dtx' has failed to load from any source 
+
+Build process reported failure for skM1_jesseArmoredIvor.d3dtx 
+Build process reported failure for skM1_jesseArmoredSoren.d3dtx 
+Build process reported failure for skM0_enderman.d3dtx 
+
+
+

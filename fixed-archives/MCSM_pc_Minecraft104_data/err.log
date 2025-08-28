@@ -1,0 +1,28 @@
+**************** adv_farlandsMazeExterior.probe FAILURE REPORT ****************
+
+ASSERTION FAILED:"!MetaClassDescription::FindMetaClassDescriptionByExtension( resource.Extension().c_str() )" 
+    C:\Telltale\BuildBot\slave\2015_07_Minecraft_Tool\build\Engine\GameEngine\PackagingSession2.cpp(578) 
+Resource C:/Telltale/Projects/Minecraft/Minecraft104/LightProbes/adv_farlandsMazeExterior.probe is meta-described, but failed to call PrepareToArchive 
+
+ Trying to connect to SourceSafe with info->  Database: "\\maimtronii\vss\art\srcsafe.ini" Root: "$/" User: "" 
+ SourceSafe::Open - Failed to start Source Safe. 
+ DataBase: "\\maimtronii\vss\art\srcsafe.ini" 
+ User: "" 
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority 200 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Building C:/Telltale/Projects/Minecraft/Minecraft104/LightProbes/adv_farlandsMazeExterior.probe 
+ Error loading adv_farlandsMazeExterior.probe 
+ Failed to load: adv_farlandsMazeExterior.probe 
+ Error loading tmppbl8lm.prop 
+ Failed to load: tmppbl8lm.prop 
+
+Build process reported failure for adv_farlandsMazeExterior.probe 
+
+
+

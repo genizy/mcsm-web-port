@@ -1,0 +1,3 @@
+skM1_jesseEnderman*.d3dtx
+skM1_jesseEllieArmor*.d3dtx
+skM1_jesseMagnusArmor*.d3dtx

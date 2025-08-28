@@ -1,0 +1,165 @@
+<!DOCTYPE Project SYSTEM "http://www.slickedit.com/dtd/vse/10.0/vpj.dtd">
+<Project
+	Version="10.0"
+	VendorName="SlickEdit"
+	WorkingDir=".">
+	<Config
+		Name="Release"
+		OutputFile=""
+		CompilerConfigName="Latest Version">
+		<Menu>
+			<Target
+				Name="Compile"
+				MenuCaption="&amp;Compile"
+				CaptureOutputWith="ProcessBuffer"
+				SaveOption="SaveCurrent"
+				RunFromDir="%rw">
+				<Exec/>
+			</Target>
+			<Target
+				Name="Build"
+				MenuCaption="&amp;Build"
+				CaptureOutputWith="ProcessBuffer"
+				SaveOption="SaveWorkspaceFiles"
+				RunFromDir="%rw">
+				<Exec/>
+			</Target>
+			<Target
+				Name="Rebuild"
+				MenuCaption="&amp;Rebuild"
+				CaptureOutputWith="ProcessBuffer"
+				SaveOption="SaveWorkspaceFiles"
+				RunFromDir="%rw">
+				<Exec/>
+			</Target>
+			<Target
+				Name="Debug"
+				MenuCaption="&amp;Debug"
+				SaveOption="SaveNone"
+				RunFromDir="%rw">
+				<Exec/>
+			</Target>
+			<Target
+				Name="Execute"
+				MenuCaption="E&amp;xecute"
+				SaveOption="SaveNone"
+				RunFromDir="%rw">
+				<Exec CmdLine='".exe"'/>
+			</Target>
+		</Menu>
+	</Config>
+	<Files>
+		<Folder
+			Name="Source Files"
+			Filters="*.c;*.C;*.cc;*.cpp;*.cp;*.cxx;*.c++;*.prg;*.pas;*.dpr;*.asm;*.s;*.bas;*.java;*.cs;*.sc;*.e;*.cob;*.html;*.rc;*.tcl;*.py;*.pl"/>
+		<Folder
+			Name="Header Files"
+			Filters="*.h;*.H;*.hh;*.hpp;*.hxx;*.inc;*.sh;*.cpy;*.if"/>
+		<Folder
+			Name="Resource Files"
+			Filters="*.ico;*.cur;*.dlg"/>
+		<Folder
+			Name="Bitmaps"
+			Filters="*.bmp"/>
+		<Folder
+			Name="Other Files"
+			Filters="">
+			<F N="_boot.lua"/>
+			<F N="_project.lua"/>
+			<F N="_system.lua"/>
+			<F N="Library/Agent.lua"/>
+			<F N="AppleTVTouchPad.lua"/>
+			<F N="Archery.lua"/>
+			<F N="Library/Assets.lua"/>
+			<F N="AutoFocuser.lua"/>
+			<F N="BlockBuilding.lua"/>
+			<F N="_dev/BlockBuildingChoreExporter.lua"/>
+			<F N="Brightness.lua"/>
+			<F N="Button.lua"/>
+			<F N="ButtonMash.lua"/>
+			<F N="Library/Callback.lua"/>
+			<F N="Camera.lua"/>
+			<F N="CameraCutDetector.lua"/>
+			<F N="CameraLens.lua"/>
+			<F N="Chase.lua"/>
+			<F N="ChoiceStats.lua"/>
+			<F N="ChoredMovement.lua"/>
+			<F N="ChoreScrubber.lua"/>
+			<F N="Combat.lua"/>
+			<F N="CombatCreeperAI.lua"/>
+			<F N="CombatEndermenAI.lua"/>
+			<F N="CombatGhastAI.lua"/>
+			<F N="CombatJesse.lua"/>
+			<F N="CombatSkeletonAI.lua"/>
+			<F N="CombatZombieAI.lua"/>
+			<F N="Library/Constants.lua"/>
+			<F N="Constraint.lua"/>
+			<F N="Crafting.lua"/>
+			<F N="Credits.lua"/>
+			<F N="Library/Cursor.lua"/>
+			<F N="Death.lua"/>
+			<F N="DebugMenu.lua"/>
+			<F N="Dialog.lua"/>
+			<F N="DialogBox.lua"/>
+			<F N="DirectControl.lua"/>
+			<F N="Drag.lua"/>
+			<F N="Emitter.lua"/>
+			<F N="EpisodeBoot.lua"/>
+			<F N="EpisodeSystem.lua"/>
+			<F N="EventLog.lua"/>
+			<F N="Game.lua"/>
+			<F N="GameDialog.lua"/>
+			<F N="GameOverrides.lua"/>
+			<F N="Group.lua"/>
+			<F N="Health.lua"/>
+			<F N="Library/Input.lua"/>
+			<F N="InteractiveTimer.lua"/>
+			<F N="Inventory.lua"/>
+			<F N="LightComposerCamera.lua"/>
+			<F N="LightComposerCharacter.lua"/>
+			<F N="LightComposerCommon.lua"/>
+			<F N="Library/Logic.lua"/>
+			<F N="Look.lua"/>
+			<F N="MeshRandomizer.lua"/>
+			<F N="_dev/MinecraftTools.lua"/>
+			<F N="Mouth.lua"/>
+			<F N="Navigate.lua"/>
+			<F N="Notification.lua"/>
+			<F N="PanicMeter.lua"/>
+			<F N="Peek.lua"/>
+			<F N="PersistentLogic.lua"/>
+			<F N="PlayerChoice.lua"/>
+			<F N="Preload.lua"/>
+			<F N="ProjectMenu.lua"/>
+			<F N="PropertyPresets.lua"/>
+			<F N="QuickTimeEvent.lua"/>
+			<F N="QuickTimeEvent_UI.lua"/>
+			<F N="Library/Range.lua"/>
+			<F N="Reticle.lua"/>
+			<F N="ReticleCameraControl.lua"/>
+			<F N="ReticleController.lua"/>
+			<F N="ReticleSelection.lua"/>
+			<F N="ReticleVerb.lua"/>
+			<F N="RichPresence.lua"/>
+			<F N="SaveBundles.lua"/>
+			<F N="SaveLoad.lua"/>
+			<F N="SceneLoader.lua"/>
+			<F N="ServerTechSetup.lua"/>
+			<F N="SessionLog.lua"/>
+			<F N="SessionProperties.lua"/>
+			<F N="Station.lua"/>
+			<F N="Struggle.lua"/>
+			<F N="Library/SubProject.lua"/>
+			<F N="Subtitle.lua"/>
+			<F N="Swipe.lua"/>
+			<F N="Library/Table.lua"/>
+			<F N="_dev/TitleCard.lua"/>
+			<F N="Library/Tools.lua"/>
+			<F N="Trigger.lua"/>
+			<F N="UI.lua"/>
+			<F N="Library/Utilities.lua"/>
+			<F N="Vignette.lua"/>
+			<F N="VirtualStick.lua"/>
+		</Folder>
+	</Files>
+</Project>

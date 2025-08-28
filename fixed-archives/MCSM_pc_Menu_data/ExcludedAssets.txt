@@ -1,0 +1,3 @@
+ui_keyArt_dioramaEpisode*.chore
+ui_keyArt_episode*.chore
+ui_popupSplash_statEpisode*.d3dtx

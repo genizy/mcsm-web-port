@@ -1,0 +1,33 @@
+**************** stairways-RGB.d3dtx FAILURE REPORT ****************
+
+ASSERTION FAILED:"false" 
+    C:\Telltale\BuildBot\slave\2015_07_Minecraft_Tool\build\Engine\GameEngine\T3Texture.cpp(304) 
+Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ASSERTION FAILED:"dstTexture.IsValid()" 
+    C:\Telltale\BuildBot\slave\2015_07_Minecraft_Tool\build\Engine\GameEngine\T3Texture_Tool.cpp(623) 
+stairways-RGB.d3dtx failed to load 
+
+ Trying to connect to SourceSafe with info->  Database: "\\maimtronii\vss\art\srcsafe.ini" Root: "$/" User: "" 
+ SourceSafe::Open - Failed to start Source Safe. 
+ DataBase: "\\maimtronii\vss\art\srcsafe.ini" 
+ User: "" 
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority 200 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension PNG 
+ Unable to find description for extension PNG 
+ Unable to find description for extension PNG 
+ Unable to find description for extension PNG 
+ Building C:/Telltale/Projects/Minecraft/Minecraft103/Textures/stairways-RGB.d3dtx 
+ Loaded: stairways-RGB.d3dtx 
+ Loaded: tmpxxzgpy.prop 
+ ERROR! 'stairways-RGB.d3dtx' has failed to load from any source 
+
+Build process reported failure for stairways-RGB.d3dtx 
+
+
+

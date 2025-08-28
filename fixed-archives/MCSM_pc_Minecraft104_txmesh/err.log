@@ -1,0 +1,69 @@
+**************** obj_gunGatlingRedstone_glow.d3dtx FAILURE REPORT ****************
+
+ASSERTION FAILED:"false" 
+    C:\Telltale\BuildBot\slave\2015_07_Minecraft_Tool\build\Engine\GameEngine\T3Texture.cpp(304) 
+Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ASSERTION FAILED:"dstTexture.IsValid()" 
+    C:\Telltale\BuildBot\slave\2015_07_Minecraft_Tool\build\Engine\GameEngine\T3Texture_Tool.cpp(623) 
+obj_gunGatlingRedstone_glow.d3dtx failed to load 
+
+ Trying to connect to SourceSafe with info->  Database: "\\maimtronii\vss\art\srcsafe.ini" Root: "$/" User: "" 
+ SourceSafe::Open - Failed to start Source Safe. 
+ DataBase: "\\maimtronii\vss\art\srcsafe.ini" 
+ User: "" 
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority 200 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Bad parse of ResourceAddress. Resource/Path is invalid, /TELLTALE/ARTDATA//TEXTURES/MINECRAFT/OBJ_GUNGATLINGREDSTONE_GLOW.TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Minecraft104/Textures/obj_gunGatlingRedstone_glow.d3dtx 
+ Loaded: obj_gunGatlingRedstone_glow.d3dtx 
+ Loaded: tmpvgk116.prop 
+ ERROR! 'obj_gunGatlingRedstone_glow.d3dtx' has failed to load from any source 
+
+Build process reported failure for obj_gunGatlingRedstone_glow.d3dtx 
+
+
+
+**************** skM0_spiderCave.d3dtx FAILURE REPORT ****************
+
+ASSERTION FAILED:"false" 
+    C:\Telltale\BuildBot\slave\2015_07_Minecraft_Tool\build\Engine\GameEngine\T3Texture.cpp(304) 
+Failed to create texture : width 0, height 0, numMips 0, format -1, usage 0 
+ASSERTION FAILED:"dstTexture.IsValid()" 
+    C:\Telltale\BuildBot\slave\2015_07_Minecraft_Tool\build\Engine\GameEngine\T3Texture_Tool.cpp(623) 
+skM0_spiderCave.d3dtx failed to load 
+
+ Trying to connect to SourceSafe with info->  Database: "\\maimtronii\vss\art\srcsafe.ini" Root: "$/" User: "" 
+ SourceSafe::Open - Failed to start Source Safe. 
+ DataBase: "\\maimtronii\vss\art\srcsafe.ini" 
+ User: "" 
+ Enabling Resource Set Boot at priority 100 
+ Enabling Resource Set Menu at priority 150 
+ Enabling Resource Set Minecraft101 at priority -1 
+ Enabling Resource Set Minecraft102 at priority -2 
+ Enabling Resource Set Minecraft103 at priority -3 
+ Enabling Resource Set Minecraft104 at priority 200 
+ Enabling Resource Set Project at priority 50 
+ Enabling Resource Set UI at priority 125 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Unable to find description for extension TGA 
+ Building C:/Telltale/Projects/Minecraft/Minecraft104/Textures/skM0_spiderCave.d3dtx 
+ Loaded: skM0_spiderCave.d3dtx 
+ Loaded: tmpnpmin5.prop 
+ ERROR! 'skM0_spiderCave.d3dtx' has failed to load from any source 
+
+Build process reported failure for skM0_spiderCave.d3dtx 
+
+
+
